@@ -1,0 +1,8 @@
+# Keep pip packages in requirements.txt.
+name: rainfall-lab
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
