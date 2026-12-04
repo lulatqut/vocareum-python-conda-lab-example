@@ -27,7 +27,7 @@ This grader uses Bash and Python’s standard library. If your version needs oth
 | The data | [`rainfall.csv`](startercode/rainfall.csv). Keep one row per station per day, with numeric `rain_mm` values. If you change column names, update the script too. |
 | The exercise | [`rainfall.py`](startercode/rainfall.py) and the [student instructions](startercode/README.md). Update the expected output after changing the data or code. |
 | Python packages | [`requirements.txt`](startercode/requirements.txt). Keep `tabulate` while the script imports it. Pin versions you have tested and use approved package sources. |
-| Conda Python version or Conda-only packages | [`environment.yml`](startercode/environment.yml). Keep pip packages in `requirements.txt`. If you rename the environment, update the activation command in the student instructions. |
+| Conda Python version or Conda-only packages | [`environment.yml`](startercode/environment.yml). Keep `pip` in `environment.yml` and list the packages it should install in `requirements.txt`. If you rename the environment, update the activation command in the student instructions. |
 
 For an Image Python-only lab, you can leave out `environment.yml`. Keep solutions and credentials out of `startercode/`; students receive those files.
 

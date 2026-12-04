@@ -1,4 +1,4 @@
-# Keep pip packages in requirements.txt.
+# Conda installs pip; list the packages pip should install in requirements.txt.
 name: rainfall-lab
 channels:
   - conda-forge
